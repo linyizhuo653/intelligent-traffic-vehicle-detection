@@ -1,0 +1,51 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE settings
+.idea/
+.vscode/
+
+# Model weights
+*.pt
+*.onnx
+
+# Generated YOLO outputs
+runs/
+optimization_results/
+
+# Local videos
+*.mp4
+*.avi
+*.mov
+
+# Local test images
+evaluation/
+bus.jpg
+traffic.jpg
+traffic2.jpg
+
+# Source-derived images pending copyright review
+sliced_detection_result.jpg
+sliced_detection_yolo11s.jpg
+
+# Early learning scripts
+archive/
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment variables and secrets
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db

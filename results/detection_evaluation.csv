@@ -1,0 +1,6 @@
+﻿image,predicted_count,inference_ms
+test1.jpg,26,102.41
+test2.jpg,21,58.25
+test3.jpg,0,38.31
+test4.jpg,16,35.58
+test5.jpg,23,41.39

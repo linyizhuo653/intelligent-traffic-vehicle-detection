@@ -1,0 +1,4 @@
+﻿experiment,total_predicted,average_inference_ms
+Baseline,86,39.903999999999996
+Experiment_A,158,114.21199999999999
+Experiment_B,203,100.52799999999999

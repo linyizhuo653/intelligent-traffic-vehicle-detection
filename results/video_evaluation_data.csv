@@ -1,0 +1,8 @@
+﻿vehicle_id,vehicle_type,direction,frame_number,timestamp,confidence
+19,car,down,47,1.53,0.9058
+172,car,down,210,6.97,0.9453
+234,car,down,332,11.04,0.9147
+252,car,down,427,14.21,0.8975
+460,car,down,530,17.65,0.9198
+602,car,down,595,19.82,0.898
+645,car,down,684,22.79,0.9218
