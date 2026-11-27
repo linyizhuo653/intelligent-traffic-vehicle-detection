@@ -157,6 +157,48 @@ http://localhost:8501
 The model weights may be downloaded automatically
 when running the application for the first time.
 
+
+## Experimental Reproducibility
+
+The original traffic videos, test images, and model weights
+are not included in this repository.
+
+To reproduce the experiments:
+
+1. Prepare a traffic video named `traffic.mp4` and place it
+   in the project root directory.
+2. Create an `evaluation/` folder and add five traffic images
+   named `test1.jpg` to `test5.jpg`.
+3. Ensure that the required dependencies are installed.
+4. The pre-trained YOLO11n and YOLO11s model weights may be
+   downloaded automatically when required.
+
+Run the following commands from the project root directory:
+
+```bash
+python experiments/evaluate_detection.py
+python experiments/evaluate_video.py
+python experiments/optimize_detection.py
+python experiments/sliced_detection.py
+python experiments/export_traffic_data.py
+python experiments/traffic_statistics.py
+```
+
+Evaluation outputs and statistical charts are saved in the
+`results/` directory.
+
+To evaluate detection metrics on new test images, update
+`results/manual_evaluation.csv` with corresponding ground-truth
+counts and TP, FP, and FN values before running:
+
+```bash
+python experiments/evaluate_metrics.py
+```
+
+The original image evaluation is based on approximate manual
+estimates. Results may vary depending on the input data,
+hardware, software environment, and inference settings.
+
 ## 8. Model Optimization Experiments
 
 Three inference configurations were tested:
@@ -238,3 +280,16 @@ Monash University Malaysia
 
 Personal project focused on computer vision,
 AI application development, and traffic data analytics.
+
+## 13. License
+
+This project's source code is licensed under the GNU
+Affero General Public License v3.0 (AGPL-3.0).
+
+This project uses [Ultralytics YOLO](https://github.com/ultralytics/ultralytics),
+which is licensed under AGPL-3.0.
+
+Third-party images, videos, and other media remain subject
+to their respective licenses and copyright restrictions.
+
+See the [LICENSE](LICENSE) file for more details.
